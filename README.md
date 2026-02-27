@@ -1,0 +1,1 @@
+- __dirname is not supported in ES module but it support in comonjs module.
